@@ -64,6 +64,10 @@ function runTests(name, fn, cases) {
 
     const summaryColor = passed === cases.length ? pc.green : pc.yellow;
     console.log(summaryColor(`Result: ${passed}/${cases.length} passed`));
+
+    if (passed !== cases.length) {
+        process.exitCode = 1;
+    }
 }
 
 /**
