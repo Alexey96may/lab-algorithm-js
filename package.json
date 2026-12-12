@@ -1,15 +1,15 @@
 {
-  "name": "algo-lab",
-  "version": "1.0.0",
-  "description": "",
-  "main": "runner.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "type": "commonjs",
-  "dependencies": {
-    "cli-table3": "^0.6.5",
-    "picocolors": "^1.1.1"
-  }
+    "name": "algo-lab",
+    "version": "0.0.1",
+    "description": "JavaScript algorithms and data structures practice lab",
+    "main": "runner.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "type": "commonjs",
+    "dependencies": {
+        "cli-table3": "^0.6.5",
+        "picocolors": "^1.1.1"
+    }
 }
